@@ -35,7 +35,7 @@
             "start": "Jul 2024",
             "end": "June 2025",
             "description": [
-                "Upgraded legacy website from <b>Vue</b> to <b>React</b> framework using <b>TypeScript</b>.",
+                "Upgraded legacy search engine website from <b>Vue</b> to <b>React</b> framework using <b>TypeScript</b>, <b>i18n</b> and <b>Ant Design</b>.",
                 "Enhanced a <b>Django</b> based train dashboard by visualising real time train position using <b>TypeScript</b> and <b>Python</b>.",
                 "Deployed an internal service-monitoring dashboard using <b>React</b> framework and <b>TypeScript</b>.",
                 "Prototyped an AI chatroom interface using <b>React</b> framework and <b>TypeScript</b>.",
