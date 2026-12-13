@@ -5,13 +5,15 @@
         "video": "https://www.youtube.com/watch?v=S9LSJvxgVWE",
         "description": "A capstone group project of 6 building Connie, an AI mentor that helps young people discover and access community arts and music activities. The team worked closely with the client and reported to 2 of Connie's developers across 2 Agile sprints.",
         "content": [
-            "Followed an Agile development cycle across 2 sprints",
-            "Collaborated with and reported to 2 developers from the Connie team",
-            "Managed tasks with GitHub Projects",
-            "Documented progress in the GitHub Wiki",
-            "Created 3 pull requests that were merged, and reviewed and approved 2 from teammates",
-            "Engineered the system prompt to return formatted event suggestions",
-            "Extended the backend so event suggestions support route planning, calendar export, bookmarking, and nearby eateries"
+            "Shipped additional features on AI-based event suggestion platform using JavaScript and Python.",
+            "Planned development goals and schedules using Scrum framework.",
+            "Validated system using STRIDE analysis",
+            "Managed contributions and version control using GitHub Projects",
+            "Documented progress using GitHub Wiki.",
+            "Optimised system prompt of LLM for implementing additional features.",
+            "Coordinated with 5 students to ship additional features on legacy platform for helping youth to discover local art events.",
+            "Partnered with 2 developers from the development team.",
+            "Delivered 3 features to the client with proper integration and documentation."
         ],
         "img": "Connie.png",
         "tools": [
@@ -33,13 +35,11 @@
         "video": "",
         "description": "An individual project applying cryptography concepts to build a command line password manager. Users manage passwords in a vault and can export it as an encrypted file protected by a master password. Developed and tested with the help of Claude AI.",
         "content": [
-            "Built a command line password manager",
-            "Add and remove passwords in the password vault",
-            "Create, export, and re-import vaults with a master password",
-            "Encrypted the whole vault on export",
-            "Applied Argon2 slow hashing to defend against brute-force attacks",
-            "Tested with Boundary Value Analysis and Attack Tree Analysis",
-            "Developed and tested with Claude AI as a coding partner"
+            "Built a command line password maanger",
+            "Designed software using MVC structure and Object-oriented design.",
+            "Secured password storage using Argon2 slow hashing.",
+            "Validated system integrity using Attack Tree Analysis and Boundary Value Analysis.",
+            "Consulted with Claude for code implementation, system design and testing."
         ],
         "img": "PasswordManager.png",
         "tools": [
@@ -59,17 +59,15 @@
         "video": "",
         "description": "An individual machine learning project detecting anomalies and out-of-distribution (OOD) images in the CIFAR-10 dataset. Models were evaluated with a range of metrics, and the findings were presented in a report written for non-technical readers.",
         "content": [
-            "Built a machine learning pipeline with Jupyter Notebook",
-            "Applied anomaly detection and OOD detection methods on CIFAR-10",
-            "Evaluated models with AUROC, AUPRC, precision, recall, and F1-score",
-            "Applied contrast data mining to analyse the results",
-            "Visualised results as graphs for intuitive presentation",
-            "Authored a report friendly to non-technical readers"
+            "Engineered machine learning pipline using Jupyter Notebook and Python.",
+            "Applied and evaluated various anomaly detection and OOD detection methods.",
+            "Applied contrast data mining to analyse results"
         ],
         "img": "ADOOD.png",
         "tools": [
             "VS Code",
-            "GitHub"
+            "GitHub",
+            "Jupyter Notebook"
         ],
         "languages": [
             "Python"
@@ -84,13 +82,10 @@
         "video": "",
         "description": "A group project of 4 predicting COVID-19 hospitalisation and mortality from pre-existing conditions. The team compared several machine learning models, including a neural network, on a large Mexican government dataset of over 600k patient records.",
         "content": [
-            "Group project of 4 using 600k+ patient records",
-            "Compared KNN, Decision Tree, Random Forest, Logistic Regression, Naive Bayes, and a Neural Network",
-            "Cleaned the data and engineered features",
-            "Handled class imbalance with SMOTE and class weighting",
-            "Tuned hyperparameters with grid search and nested cross-validation",
-            "Evaluated models with precision, recall, and F1-score",
-            "Authored an ACL-formatted report on feature importance and model performance for clinical triage"
+            "Coordinated a group of 4 students.",
+            "Applied and evaluated various machine learning models.",
+            "Constructed machine learning pipeline with Python.",
+            "Performed version control with GitHub."
         ],
         "img": "Covid19.png",
         "tools": [
@@ -110,12 +105,8 @@
         "video": "",
         "description": "An individual project building a shared whiteboard where multiple users draw on the same canvas at the same time. Collaborators can chat in a built-in chatroom, while the host approves new users and can remove them.",
         "content": [
-            "Designed a concurrent client-server architecture with Java RMI",
-            "Supported free drawing, shapes, and text on a shared canvas",
-            "Added a chatroom for collaborators",
-            "Gave the host rights to approve new users and kick them",
-            "Built the GUI with the Swing library",
-            "Saved whiteboards with JSON for persistent storage"
+            "Created a shared whiteboard using Java.",
+            "Built GUI using Swing library."
         ],
         "img": "SWB.png",
         "tools": [
@@ -134,12 +125,9 @@
         "video": "https://youtu.be/jHEP-eSufVw",
         "description": "An individual project building a concurrent client-server dictionary. Clients connect over TCP to search, add, or remove words at the same time, with read/write locks keeping the data thread safe. Includes a Swing GUI and uses JSON for both data transmission and storage.",
         "content": [
-            "Designed a concurrent client-server architecture over TCP",
-            "Ensured thread safety with ReentrantReadWriteLock",
-            "Persisted changes with background flush threads",
-            "Used Gson for JSON data transmission and storage",
-            "Built the client GUI with the Swing library",
-            "Unit tested with JUnit 5"
+            "Developed the dictionary server using Java.",
+            "Ensured thread safety using ReadWriteLock.",
+            "Built GUI using Swing library."
         ],
         "img": "MTDS.png",
         "tools": [
@@ -158,10 +146,10 @@
         "video": "https://youtu.be/cnPtKdZTn8k",
         "description": "A group project of 6 building an Android mobile application to support eldercare. Led the team and developed the backend for an AI doctor feature powered by the ChatGPT API.",
         "content": [
-            "Led a team of 6 and coordinated teamwork",
-            "Built the backend for the AI doctor response feature",
-            "Connected the ChatGPT API to the app's backend",
-            "Managed version control with GitHub"
+            "Led a group of 6 students to develop an app to support eldercare.",
+            "Developed app using Java and MVC structure.",
+            "Performed version control with GitHub.",
+            "Implemented AI responses using ChatGPT api."
         ],
         "img": "ElderCare.png",
         "tools": [
@@ -180,10 +168,11 @@
         "video": "https://youtu.be/lIl9eFFzvNU",
         "description": "A group project of 5 practising the SCRUM software development lifecycle. The team delivered across 3 two-week sprints with sprint planning, reviews, and retrospectives, producing detailed documentation throughout.",
         "content": [
-            "Group project of 5 following the SCRUM lifecycle",
-            "Delivered across 3 two-week sprints",
-            "Held sprint planning, reviews, and retrospectives every sprint",
-            "Produced detailed documentation throughout the lifecycle"
+            "Directed a group of 5 to build a website for urban tree exploration.",
+            "Managed development progress using SCRUM.",
+            "Held sprint planning, reviews and retrospectives.",
+            "Delievered 3 features to the client",
+            "Produced detailed documentation throughout the lifecycle."
         ],
         "img": "UrbanTreeExplorer.png",
         "tools": [
@@ -200,11 +189,9 @@
         "video": "",
         "description": "A 2-person project building a live video monitoring system with WebRTC. Users broadcast video to viewers through a standard web browser. As the main contributor, built the UI layouts and the frontend broadcast logic.",
         "content": [
-            "Main contributor in a team of 2",
-            "Built the UI layouts and frontend broadcast logic",
-            "Streamed live video in the browser with the WebRTC API",
-            "Added a viewer counter and video recording",
-            "Implemented motion detection and face tracking"
+            "Partnered with another student to create a web-based online brocast system.",
+            "Built UI and broadcast logic using JavaScript and HTML.",
+            "Performed version control using GitHub."
         ],
         "img": "WebRTC.png",
         "tools": [
@@ -225,10 +212,12 @@
         "video": "https://youtu.be/9y5wvXi1GQc",
         "description": "A final year group project building a 3D online multiplayer driving simulator that raises traffic safety awareness, supporting 4 players online. Led a team of 3 and built the core framework with an MVVM structure.",
         "content": [
-            "Led a team of 3 as the final year project",
-            "Supported 4 players online",
-            "Built the core game framework with MVVM architecture",
-            "Handled game logic, player character, UI, and HUD"
+            "Facilitated a group of 3 students to build a multiplayer driving simulator.",
+            "Researched for implementing multiplayer game in Godot.",
+            "Constructed the game using MVVM arhitecture",
+            "Developed a multi-player driving game in Godot using GDScript.",
+            "Programmed system logic, UI and player controls.",
+            "Created a promotional video using Davinci Resolve."
         ],
         "img": "DriveMaster.png",
         "tools": [
@@ -248,9 +237,10 @@
         "video": "https://youtu.be/atSQNczFSOY",
         "description": "A 2D roguelike game built by a team of 4. Led the team, designed the procedural map generation algorithm, and built the game framework, player character, environment, and UI.",
         "content": [
-            "Led a team of 4",
-            "Designed a procedural random map generation algorithm",
-            "Built the game framework, player character, environment, and UI"
+            "Led a group of 4 students creating a 2D rogue like game.",
+            "Designed and implemented a random map generation algorithm.",
+            "Built game framework, character controls, game world, and UI in Unity using C#.",
+            "Created a promotional video using Davinci Resolve."
         ],
         "img": "StudyWar.png",
         "tools": [
@@ -270,9 +260,9 @@
         "video": "https://youtu.be/6NQb9DSFOFw",
         "description": "A group project of 4 providing a 3D environment where students answer multiple choice questions in an interactive and engaging way. Responsible for the system design and the game scenery design.",
         "content": [
-            "Group project of 4 building an interactive 3D quiz",
-            "Responsible for the system design",
-            "Designed the game scenery"
+            "Coordinated a group of 4 building an interactive 3D quiz.",
+            "Programmed game framework and game logic in Unity using C#.",
+            "Designed game scenery"
         ],
         "img": "Toohak3D.png",
         "tools": [
@@ -292,8 +282,7 @@
         "video": "https://youtu.be/-CQODUmZ-Hs",
         "description": "An individual full-stack web application where users log in to post and search for lost or found items.",
         "content": [
-            "Individual full-stack web app",
-            "Supports login, post management, and item search"
+            "Developed a full-stack website for managing lost and found records using PHP, JavaScript and HTML."
         ],
         "img": "LostAndFound.png",
         "tools": [
@@ -316,10 +305,8 @@
         "video": "https://youtu.be/8bH0QCbVa1Y",
         "description": "A group project building a full CRUD library management system. Users can add, edit, and delete book records, manage borrow, return, and reserve status, search by title, and sort by ISBN or title.",
         "content": [
-            "Group project using object-oriented programming",
-            "Full CRUD for book records",
-            "Tracks borrow, return, and reserve status",
-            "Search by title and sort by ISBN or title"
+            "Collaborated with another student to build a library management system.",
+            "Programmed system logic and UI in Eclipse using Java and OOP."
         ],
         "img": "LibraryManagementSystem.png",
         "tools": [
@@ -338,16 +325,19 @@
         "video": "https://youtu.be/b9GsPJplkHM",
         "description": "A group project of 4 designing a Switch Joy-Con adaptor for a child with Spinal Muscular Atrophy (SMA) to improve their gaming experience. Developed with Arduino and modelled in 3D.",
         "content": [
-            "Group project of 4",
-            "Designed a Switch Joy-Con adaptor for a child with SMA",
-            "Developed with Arduino",
-            "Modelled the adaptor in 3D"
+            "Partnered with 3 students for designing and building an assistive device for disabled child.",
+            "Designed device using 3D Blender",
+            "Programmed device control logic using C++.",
+            "Built device using Arduino parts."
         ],
         "img": "SMA.png",
         "tools": [
-            "3D Blender"
+            "3D Blender",
+            "Arduino"
         ],
-        "languages": [],
+        "languages": [
+            "C++"
+        ],
         "gallery": "SMA",
         "imageCount": 7,
         "date": "Sep 2020 -- Nov 2020"
@@ -358,9 +348,7 @@
         "video": "https://youtu.be/UclXB3TGCxk",
         "description": "An individual iOS calculator app that supports binary, decimal, and hexadecimal calculation, plus random value generation.",
         "content": [
-            "Individual iOS project",
-            "Calculates in binary, decimal, and hexadecimal",
-            "Generates random values"
+            "Programmed a simple IOS calculator app on XCode using Swift."
         ],
         "img": "IOSCalculator.png",
         "tools": [
@@ -379,9 +367,7 @@
         "video": "https://youtu.be/JPNvxK6WqMM",
         "description": "An individual Android sandbox mini game where users insert and delete icons that move around the screen and bounce off the edges.",
         "content": [
-            "Individual Android game",
-            "Insert and delete icons on screen",
-            "Icons move around and bounce off the screen edges"
+            "Created a mini game as Android app in Android Studio using Java"
         ],
         "img": "AndroidApp.png",
         "tools": [
@@ -400,7 +386,8 @@
         "video": "https://youtu.be/WjW6a7ZGf7A",
         "description": "A group promotional video for the Infinity Glass, a conceptual product.",
         "content": [
-            "Group project producing a promotional video for a conceptual product"
+            "Teamed with 3 students for producing a promotional video for conceptual product.",
+            "Created a promotional video using Davinci Resolve."
         ],
         "img": "InfinityGlasses.png",
         "tools": [
@@ -417,8 +404,8 @@
         "video": "https://youtu.be/5QMFE3sMulw",
         "description": "A group presentation video by a team of 4 discussing the welfare system in Western Europe.",
         "content": [
-            "Group project of 4 producing an academic presentation video",
-            "Discussed the welfare system in Western Europe"
+            "Directed a group of 4 to create a video for discussing welfare system in Western Europe.",
+            "Produced video using Davinci Resolve."
         ],
         "img": "WelfareSystem.png",
         "tools": [
@@ -435,9 +422,7 @@
         "video": "https://youtu.be/lwVbI44llqI",
         "description": "An individual promotional video for a conceptual 3D open-world exploration game with time travel mechanics, including original 3D modelling and video editing.",
         "content": [
-            "Individual promotional video for a conceptual 3D open-world game",
-            "Features a time travel mechanics concept",
-            "Created the 3D models and edited the video"
+            "Created a promotional video for a conceptual game using 3D Blender and Davinci Resolve"
         ],
         "img": "BackToThePast.png",
         "tools": [
@@ -455,7 +440,7 @@
         "video": "https://youtu.be/mwkN7_QfB78",
         "description": "An individual 3D animation of the Cobra Maneuver.",
         "content": [
-            "Individual 3D animation project"
+            "Created a short animation using 3DS Max"
         ],
         "img": "CobraManeuver.png",
         "tools": [
