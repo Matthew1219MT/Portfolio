@@ -35,7 +35,7 @@
         "video": "",
         "description": "An individual project applying cryptography concepts to build a command line password manager. Users manage passwords in a vault and can export it as an encrypted file protected by a master password. Developed and tested with the help of Claude AI.",
         "content": [
-            "Built a command line password maanger",
+            "Built a command line password manager",
             "Designed software using MVC structure and Object-oriented design.",
             "Secured password storage using Argon2 slow hashing.",
             "Validated system integrity using Attack Tree Analysis and Boundary Value Analysis.",
@@ -59,7 +59,7 @@
         "video": "",
         "description": "An individual machine learning project detecting anomalies and out-of-distribution (OOD) images in the CIFAR-10 dataset. Models were evaluated with a range of metrics, and the findings were presented in a report written for non-technical readers.",
         "content": [
-            "Engineered machine learning pipline using Jupyter Notebook and Python.",
+            "Engineered machine learning pipeline using Jupyter Notebook and Python.",
             "Applied and evaluated various anomaly detection and OOD detection methods.",
             "Applied contrast data mining to analyse results"
         ],
@@ -171,7 +171,7 @@
             "Directed a group of 5 to build a website for urban tree exploration.",
             "Managed development progress using SCRUM.",
             "Held sprint planning, reviews and retrospectives.",
-            "Delievered 3 features to the client",
+            "Delivered 3 features to the client",
             "Produced detailed documentation throughout the lifecycle."
         ],
         "img": "UrbanTreeExplorer.png",
@@ -189,7 +189,7 @@
         "video": "",
         "description": "A 2-person project building a live video monitoring system with WebRTC. Users broadcast video to viewers through a standard web browser. As the main contributor, built the UI layouts and the frontend broadcast logic.",
         "content": [
-            "Partnered with another student to create a web-based online brocast system.",
+            "Partnered with another student to create a web-based online broadcast system.",
             "Built UI and broadcast logic using JavaScript and HTML.",
             "Performed version control using GitHub."
         ],
@@ -214,7 +214,7 @@
         "content": [
             "Facilitated a group of 3 students to build a multiplayer driving simulator.",
             "Researched for implementing multiplayer game in Godot.",
-            "Constructed the game using MVVM arhitecture",
+            "Constructed the game using MVVM architecture",
             "Developed a multi-player driving game in Godot using GDScript.",
             "Programmed system logic, UI and player controls.",
             "Created a promotional video using Davinci Resolve."
@@ -237,7 +237,7 @@
         "video": "https://youtu.be/atSQNczFSOY",
         "description": "A 2D roguelike game built by a team of 4. Led the team, designed the procedural map generation algorithm, and built the game framework, player character, environment, and UI.",
         "content": [
-            "Led a group of 4 students creating a 2D rogue like game.",
+            "Led a group of 4 students creating a 2D roguelike game.",
             "Designed and implemented a random map generation algorithm.",
             "Built game framework, character controls, game world, and UI in Unity using C#.",
             "Created a promotional video using Davinci Resolve."
@@ -348,7 +348,7 @@
         "video": "https://youtu.be/UclXB3TGCxk",
         "description": "An individual iOS calculator app that supports binary, decimal, and hexadecimal calculation, plus random value generation.",
         "content": [
-            "Programmed a simple IOS calculator app on XCode using Swift."
+            "Programmed a simple iOS calculator app on XCode using Swift."
         ],
         "img": "IOSCalculator.png",
         "tools": [

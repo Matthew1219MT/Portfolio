@@ -22,19 +22,23 @@ const AboutMe: React.FC = () => {
     type EduCardProps = {
         uni: string, 
         degree: string, 
-        date: string
+        date: string,
+        score: string
     }
 
-    const EduCard: React.FC<EduCardProps> = ({uni, degree, date}) => {
-        return (<Card sx={{ maxWidth: 350, height: 150, backgroundColor: '#363636'}} className='about-me-card'>
+    const EduCard: React.FC<EduCardProps> = ({uni, degree, date, score}) => {
+        return (<Card sx={{ maxWidth: 350, backgroundColor: '#363636'}} className='about-me-card'>
             <Typography gutterBottom sx={{ color: 'rgb(255, 255, 135)', fontSize: 18 }}>
                 {uni}
             </Typography>
-            <Typography sx={{ color: 'white', fontSize: 22, fontWeight: 700 }}>
+            <Typography gutterBottom sx={{ color: 'white', fontSize: 22, fontWeight: 700 }}>
                 <u>{degree}</u>
             </Typography>
             <Typography gutterBottom sx={{ color: 'white', fontSize: 18 }}>
                 {date}
+            </Typography>
+            <Typography gutterBottom sx={{ color: 'white', fontSize: 18 }}>
+                {score}
             </Typography>
         </Card>);
     }
@@ -172,7 +176,7 @@ const AboutMe: React.FC = () => {
             <h2>Education</h2>
             <div className='about-me-container'>
                 {CV.education.map((edu)=>{
-                    return <EduCard uni={edu.university} degree={edu.title} date={`${edu.start}-${edu.end}`}/>
+                    return <EduCard uni={edu.university} degree={edu.title} date={`${edu.start}-${edu.end}`} score={edu.score}/>
                 })}
             </div>
         </div>

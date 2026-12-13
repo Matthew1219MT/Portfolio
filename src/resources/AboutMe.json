@@ -2,18 +2,18 @@
     "description": "Full-stack software engineer currently completing a Master of IT at the University of Melbourne (WAM 81), with industry experience building React TypeScript and Python systems in production environments. Strong track record delivering web applications end-to-end and leading development teams across academic and professional projects.",
     "education": [
         {
-            "title": "Master of Information Technology",
+            "title": "Master of Information Technology (with Distinction)",
             "university": "The University of Melbourne",
             "start": "Mar 2025",
             "end": "Dec 2026",
-            "wam": "83.636"
+            "score": "WAM 83.636"
         },
         {
             "title": "BSc (Hons) Internet and Multimedia Technologies",
             "university": "Hong Kong Polytechnic University",
             "start": "Sep 2020",
             "end": "Jun 2024",
-            "gpa": "3.38"
+            "score": "WGPA 3.38"
         }
     ],
     "employment": [
@@ -26,7 +26,7 @@
                 "Researched and prototyped <b>AI-driven</b> donation prediction system.",
                 "Analysed and documented legacy <b>Laravel</b> project for Online Donation Platform, visualised high-level system architecture.",
                 "Developed user locating feature using <b>PHP</b> and <b>JavaScript</b>.",
-                "Validated website accessiblity against <b>WCAG</b> standards."
+                "Validated website accessibility against <b>WCAG</b> standards."
             ]
         },
         {
@@ -39,7 +39,8 @@
                 "Enhanced a <b>Django</b> based train dashboard by visualising real time train position using <b>TypeScript</b> and <b>Python</b>.",
                 "Deployed an internal service-monitoring dashboard using <b>React</b> framework and <b>TypeScript</b>.",
                 "Prototyped an AI chatroom interface using <b>React</b> framework and <b>TypeScript</b>.",
-                "Modernised legacy projects written in <b>JavaScript</b> by rewriting them in <b>TypeScript</b>"
+                "Modernised legacy projects written in <b>JavaScript</b> by rewriting them in <b>TypeScript</b>",
+                "Tested codebase using Jest."
             ]
         },
         {
@@ -71,7 +72,7 @@
         },
         {
             "name": "Framework",
-            "list": ["React", "Next.js", "Laravel"]
+            "list": ["React", "Django", "Laravel"]
         },
         {
             "name": "Programming",
@@ -96,10 +97,6 @@
         {
             "name": "Database",
             "list": ["MongoDB", "MySQL"]
-        },
-        {
-            "name": "Cloud",
-            "list": ["AWS (Certified Cloud Practitioner)"]
         }
     ],
     "languages": [
