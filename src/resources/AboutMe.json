@@ -1,5 +1,5 @@
 {
-    "description": "Full-stack software engineer currently completing a Master of IT at the University of Melbourne (WAM 81), with industry experience building React TypeScript and Python systems in production environments. Strong track record delivering web applications end-to-end and leading development teams across academic and professional projects.",
+    "description": "A full-stack software engineer that is passionate on learning new technologies while being a quick learner, with industry experience on building web applications and platforms. He has rich experience in leading and collaborating with development teams across academic and professional projects, making him a team player who is easy to communicate and work with.",
     "education": [
         {
             "title": "Master of Information Technology (with Distinction)",
@@ -30,21 +30,29 @@
             ]
         },
         {
-            "title": "Programmer",
+            "title": "Part-Time Programmer",
+            "company": "LinkPower Technology Limited",
+            "start": "Feb 2025",
+            "end": "Jun 2025",
+            "description": [
+                "Enhanced a <b>Django</b> based train dashboard by visualising real time train position using <b>TypeScript</b> and <b>Python</b>.",
+                "Prototyped an AI chatroom interface using <b>React</b> framework and <b>TypeScript</b>."
+            ]
+        },
+        {
+            "title": "Full-Time Programmer",
             "company": "LinkPower Technology Limited",
             "start": "Jul 2024",
-            "end": "June 2025",
+            "end": "Jan 2025",
             "description": [
                 "Upgraded legacy search engine website from <b>Vue</b> to <b>React</b> framework using <b>TypeScript</b>, <b>i18n</b> and <b>Ant Design</b>.",
-                "Enhanced a <b>Django</b> based train dashboard by visualising real time train position using <b>TypeScript</b> and <b>Python</b>.",
                 "Deployed an internal service-monitoring dashboard using <b>React</b> framework and <b>TypeScript</b>.",
-                "Prototyped an AI chatroom interface using <b>React</b> framework and <b>TypeScript</b>.",
                 "Modernised legacy projects written in <b>JavaScript</b> by rewriting them in <b>TypeScript</b>",
                 "Tested codebase using Jest."
             ]
         },
         {
-            "title": "Project Technical Assistant",
+            "title": "Part-Time Project Technical Assistant",
             "company": "Hong Kong Polytechnic University Information Technology Service Office",
             "start": "Jun 2023",
             "end": "Aug 2023",
@@ -53,7 +61,7 @@
             ]
         },
         {
-            "title": "Student Assistant",
+            "title": "Part-Time Student Assistant",
             "company": "Hong Kong Polytechnic University Industrial Center",
             "start": "Dec 2022",
             "end": "Jun 2024",
