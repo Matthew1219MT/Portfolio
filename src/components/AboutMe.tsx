@@ -154,7 +154,7 @@ const AboutMe: React.FC = () => {
     return <div>
         <div className='about-me-container'>
             {contextHolder}
-            <Avatar alt="Avatar Image" src={`${process.env.PUBLIC_URL}/resources/Avatar.jpg`} sx={{ width: 300, height: 300}}/>
+            <Avatar alt="Avatar Image" src={`${import.meta.env.BASE_URL}resources/Avatar.jpg`} sx={{ width: 300, height: 300}}/>
             <div className='about-me-sub-container'>
                 <h1>Chun Hei Tse</h1>
                 <div className='about-me-container'>
@@ -219,4 +219,4 @@ const AboutMe: React.FC = () => {
     </div>
 }
 
-export default AboutMe;
+export default AboutMe;

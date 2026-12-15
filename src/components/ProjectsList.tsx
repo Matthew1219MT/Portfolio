@@ -87,7 +87,7 @@ const AcademicProjects: React.FC<Props> = ({ config, title, path }) => {
         style={loading ? { display: "none" } : {}}
         component="img"
         height="140"
-        image={`${process.env.PUBLIC_URL}/resources/thumbnail/${img}`}
+        image={`${import.meta.env.BASE_URL}resources/thumbnail/${img}`}
         alt="project image"
         onLoad={() => { setLoading(false) }}
       />
@@ -165,4 +165,4 @@ const AcademicProjects: React.FC<Props> = ({ config, title, path }) => {
   </div>);
 }
 
-export default AcademicProjects;
+export default AcademicProjects;

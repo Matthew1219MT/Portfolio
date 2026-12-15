@@ -36,7 +36,7 @@ const ProjectShowcase:React.FC<Props> = ({project, projects, title, path}) => {
             style={loading ? { display: "none" } : {}}
             component="img"
             height="140"
-            image={`${process.env.PUBLIC_URL}/resources/thumbnail/${img}`}
+            image={`${import.meta.env.BASE_URL}resources/thumbnail/${img}`}
             alt="project image"
             onLoad={()=>{setLoading(false)}}
           />
@@ -69,7 +69,7 @@ const ProjectShowcase:React.FC<Props> = ({project, projects, title, path}) => {
             {image_list.length > 0 && <ImageList variant="masonry" cols={3} gap={8}>
             {image_list.map((image, index) => (
                 <ImageListItem key={index}>
-                    <img src={`${process.env.PUBLIC_URL}/resources/gallery/${project.gallery}/${image}`} alt={image} loading="lazy"/>
+                    <img src={`${import.meta.env.BASE_URL}resources/gallery/${project.gallery}/${image}`} alt={image} loading="lazy"/>
                 </ImageListItem>
             ))}
             </ImageList>}
@@ -102,4 +102,4 @@ const ProjectShowcase:React.FC<Props> = ({project, projects, title, path}) => {
     </div>
 }
 
-export default ProjectShowcase;
+export default ProjectShowcase;

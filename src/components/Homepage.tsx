@@ -34,12 +34,12 @@ const Homepage: React.FC<Props> = ({academicProjects, personalProjects}) => {
         return <div className={className}><Carousel className="home-page-carousel" autoplay arrows>
             {shuffle(academicProjects).map((project, index) => {
                 return <div className="home-page-img-div" key={index}>
-                    <img style={{borderRadius: "25px"}} onClick={()=>navigate(`/academic-projects${project.path}`)} height={isMobile ? "240px" : "360px"} alt={`image of ${project.title}`} src={`${process.env.PUBLIC_URL}/resources/thumbnail/${project.img}`}/>
+                    <img style={{borderRadius: "25px"}} onClick={()=>navigate(`/academic-projects${project.path}`)} height={isMobile ? "240px" : "360px"} alt={`image of ${project.title}`} src={`${import.meta.env.BASE_URL}resources/thumbnail/${project.img}`}/>
                 </div>
             })}
             {shuffle(personalProjects).map((project, index) => {
                 return <div className="home-page-img-div" onClick={()=>navigate(`/personal-projects${project.path}`)} key={index}>
-                    <img style={{borderRadius: "25px"}} height={isMobile ? "240px" : "360px"} alt={`image of ${project.title}`} src={`${process.env.PUBLIC_URL}/resources/thumbnail/${project.img}`}/>
+                    <img style={{borderRadius: "25px"}} height={isMobile ? "240px" : "360px"} alt={`image of ${project.title}`} src={`${import.meta.env.BASE_URL}resources/thumbnail/${project.img}`}/>
                 </div>
             })}
         </Carousel></div>;
@@ -51,4 +51,4 @@ const Homepage: React.FC<Props> = ({academicProjects, personalProjects}) => {
     </div>);
 }
 
-export default Homepage;
+export default Homepage;
