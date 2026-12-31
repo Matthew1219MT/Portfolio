@@ -105,6 +105,10 @@
         {
             "name": "Database",
             "list": ["MongoDB", "MySQL"]
+        },
+        {
+            "name": "AI / LLM",
+            "list": ["Claude", "Calude Code", "ChatGPT", "Gemini"]
         }
     ],
     "languages": [
