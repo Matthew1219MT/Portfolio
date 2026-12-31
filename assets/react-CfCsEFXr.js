@@ -1,4 +1,4 @@
-import{n as e,r as t}from"./index-rZHAdJVU.js";var n=t(e(),1),r=`abort.canplay.canplaythrough.durationchange.emptied.encrypted.ended.error.loadeddata.loadedmetadata.loadstart.pause.play.playing.progress.ratechange.seeked.seeking.stalled.suspend.timeupdate.volumechange.waiting.waitingforkey.resize.enterpictureinpicture.leavepictureinpicture.webkitbeginfullscreen.webkitendfullscreen.webkitpresentationmodechanged`.split(`.`),i=globalThis.document?.createElement(`template`);i&&(i.innerHTML=`
+import{n as e,r as t}from"./index-Cq6GNNo-.js";var n=t(e(),1),r=`abort.canplay.canplaythrough.durationchange.emptied.encrypted.ended.error.loadeddata.loadedmetadata.loadstart.pause.play.playing.progress.ratechange.seeked.seeking.stalled.suspend.timeupdate.volumechange.waiting.waitingforkey.resize.enterpictureinpicture.leavepictureinpicture.webkitbeginfullscreen.webkitendfullscreen.webkitpresentationmodechanged`.split(`.`),i=globalThis.document?.createElement(`template`);i&&(i.innerHTML=`
     <style>
       :host {
         display: inline-block;
